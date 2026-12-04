@@ -24,12 +24,6 @@ pipeline {
                 bat 'mvn clean test'
             }
         }
-        stage('Docker Check') {
-        steps {
-        bat 'docker version'
-        bat 'docker compose version'
-    }
-  }
     }
 
     post {
